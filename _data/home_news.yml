@@ -1,3 +1,10 @@
+- date: Dec 2026
+  text: >-
+    We present <a href="https://www.happywan.cn/">HappyWan</a>, our latest video generation model.
+    HappyWan debuts at #1 on both the <a href="https://artificialanalysis.ai/video/leaderboard/text-to-video">Text-to-Video</a>
+    and <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video">Image-to-Video</a> leaderboards at Artificial Analysis (with audio).
+    On Text-to-Video, HappyWan scores 1,197 Elo, up 152 points from HappyHorse-1.1’s 1,045.
+    I’m honored to have contributed to the final release.
 - date: Jun 2026
   text: LiveWorld is accepted to ECCV 2026.
 - date: May 2026
